@@ -39,7 +39,13 @@ sensor → front end → ADC → firmware → board.
   <img src="https://img.shields.io/badge/Firebase-1f2328?style=for-the-badge&logo=firebase&logoColor=c8a24a" alt="Firebase"/>
 </p>
 
-### `3` Application circuits (projects)
+### `3` Field experience
+
+| Role | Organisation | Period | Focus |
+|---|---|---|---|
+| 🤖 **Embedded Firmware Intern** | [Phiscape](https://phiscape.com), a robotics & automation startup in Kollam | May – Jun 2026 | Programming microcontrollers for robotics and automation products |
+
+### `4` Application circuits (projects)
 
 | # | Project | What it shows | Stack |
 |:-:|---|---|---|
@@ -49,7 +55,7 @@ sensor → front end → ADC → firmware → board.
 | 04 | ☀️ **[IoT Solar Panel Health Monitor](https://github.com/gokulsooraj53-star/solar-panel-health-monitor)** | ESP32 + ACS712 V/I/P measurement streamed to Firebase; live web dashboard, health evaluation, analytics | `ESP32` `IoT` `Firebase` |
 | 05 | 🔐 **[Discrete-Logic Digital Code Lock](https://github.com/gokulsooraj53-star/discrete-logic-code-lock)** | 4-bit passcode lock as a hardware state machine: gates, flip-flops, counters, no MCU; breadboard → PCB | `Digital design` `FSM` `PCB` |
 
-### `4` Electrical characteristics
+### `5` Electrical characteristics
 
 | Parameter | Value |
 |---|---|
@@ -60,7 +66,7 @@ sensor → front end → ADC → firmware → board.
 | Leadership | Web Team, IEEE Student Branch · Execom Member, TKMCE |
 | Languages | English · Hindi · Malayalam |
 
-### `5` Ordering information
+### `6` Ordering information
 
 Looking for **internships in VLSI, digital design, or embedded hardware**.
 Reach me on [LinkedIn](https://linkedin.com/in/gokul-sooraj) or at **gokulsooraj53@gmail.com**.
