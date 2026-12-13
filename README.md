@@ -28,17 +28,6 @@ sensor → front end → ADC → firmware → board.
 - 🛠️ **Board bring-up**: schematic → 2-layer PCB → solder → probe → fix
 - 🩺 **Biomedical bias**: stethoscopes, closed-loop stimulation, physiological sensing
 
-### `3` Pin configuration
-
-| Pin group | Signals |
-|---|---|
-| **CORE** | Digital logic design (sequential logic, FSMs) · DSP (FFT, filtering) · Embedded systems |
-| **HDL / LANG** | Verilog · Embedded C · Python |
-| **ANALOG** | Analog front end · ADC interfacing · 2-layer PCB design · Board debugging |
-| **MCU** | STM32 (Cortex-M4) · ESP32 · Arduino |
-| **BUS** | ADC · GPIO · I²C · UART · Wi-Fi |
-| **EDA** | Cadence (VLSI flow) · EasyEDA · Proteus · Tinkercad · Git |
-
 <p>
   <img src="https://img.shields.io/badge/Verilog-1f2328?style=for-the-badge&logo=v&logoColor=c8a24a" alt="Verilog"/>
   <img src="https://img.shields.io/badge/Embedded%20C-1f2328?style=for-the-badge&logo=c&logoColor=c8a24a" alt="Embedded C"/>
@@ -50,20 +39,7 @@ sensor → front end → ADC → firmware → board.
   <img src="https://img.shields.io/badge/Firebase-1f2328?style=for-the-badge&logo=firebase&logoColor=c8a24a" alt="Firebase"/>
 </p>
 
-### `4` Functional block diagram
-
-```mermaid
-flowchart LR
-    S["Sensors<br/>mic · GSR · ECG/PPG<br/>IMU · ACS712"] --> AFE["Analog front end<br/>amplify · filter · scale"]
-    AFE --> ADC["ADC"]
-    ADC --> MCU["MCU firmware<br/>STM32 · ESP32"]
-    MCU --> DSP["DSP<br/>FFT · filters · wavelets"]
-    MCU --> IO["Actuation / alerts<br/>stimulation · LEDs"]
-    MCU --> NET["Wi-Fi → cloud<br/>dashboards"]
-    FSM["Discrete logic<br/>gates · flip-flops · counters"] -. "no-CPU designs" .-> IO
-```
-
-### `5` Application circuits (projects)
+### `3` Application circuits (projects)
 
 | # | Project | What it shows | Stack |
 |:-:|---|---|---|
@@ -73,7 +49,7 @@ flowchart LR
 | 04 | ☀️ **[IoT Solar Panel Health Monitor](https://github.com/gokulsooraj53-star/solar-panel-health-monitor)** | ESP32 + ACS712 V/I/P measurement streamed to Firebase; live web dashboard, health evaluation, analytics | `ESP32` `IoT` `Firebase` |
 | 05 | 🔐 **[Discrete-Logic Digital Code Lock](https://github.com/gokulsooraj53-star/discrete-logic-code-lock)** | 4-bit passcode lock as a hardware state machine: gates, flip-flops, counters, no MCU; breadboard → PCB | `Digital design` `FSM` `PCB` |
 
-### `6` Electrical characteristics
+### `4` Electrical characteristics
 
 | Parameter | Value |
 |---|---|
@@ -84,7 +60,7 @@ flowchart LR
 | Leadership | Web Team, IEEE Student Branch · Execom Member, TKMCE |
 | Languages | English · Hindi · Malayalam |
 
-### `7` Ordering information
+### `5` Ordering information
 
 Looking for **internships in VLSI, digital design, or embedded hardware**.
 Reach me on [LinkedIn](https://linkedin.com/in/gokul-sooraj) or at **gokulsooraj53@gmail.com**.
