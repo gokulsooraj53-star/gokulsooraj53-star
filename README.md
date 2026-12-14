@@ -1,74 +1,60 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Gokul Sooraj — ECE · Digital Design · VLSI · Embedded" width="100%"/>
+  <img src="assets/oscilloscope.svg" alt="Oscilloscope banner: Gokul Sooraj" width="100%"/>
 </p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/gokul-sooraj"><img src="https://img.shields.io/badge/LinkedIn-gokul--sooraj-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:gokulsooraj53@gmail.com"><img src="https://img.shields.io/badge/Email-gokulsooraj53%40gmail.com-c8a24a?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Location-Thiruvananthapuram%2C%20Kerala-0b1f17?style=flat-square" alt="Location"/>
-  <img src="https://img.shields.io/badge/B.Tech%20ECE-CGPA%209.1-5ef2a8?style=flat-square&labelColor=0b1f17" alt="CGPA 9.1"/>
-</p>
+<p align="center">3rd-year ECE | TKM College of Engineering, Kollam | Embedded Systems</p>
 
 ---
 
-### `1` General description
+## About
 
-Third-year **Electronics & Communication Engineering** undergraduate at TKM College of Engineering, Kollam.
-I work where the analog world meets digital logic: **ADC analog front ends, sequential logic and state machines,
-signal processing on microcontrollers, and 2-layer PCBs** I can debug at the bench.
+ECE student at TKM College of Engineering, Kollam (B.Tech 2024–2028, CGPA 9.1).
+Interested in embedded systems and hardware design.
 
-I'm heading toward **VLSI and digital design**, and I like projects that make me own the whole chain:
-sensor → front end → ADC → firmware → board.
+## Skills
 
-### `2` Features
+- **Programming:** C, Python, Java (basic)
+- **Embedded and hardware:** ESP32, Arduino, STM32 (basic), PCB design and soldering
+- **Tools:** EasyEDA, Proteus, Tinkercad, Cadence (basic)
 
-- 🔌 **Mixed-signal front ends**: mic preamps, Hall-effect current sensing, resistor-divider scaling into ADC range
-- 📈 **DSP on Cortex-M4**: FFT spectral analysis, digital filtering, wavelet denoising
-- 🧮 **Digital design without a CPU**: hardware state machines from gates, flip-flops and counters
-- 🛠️ **Board bring-up**: schematic → 2-layer PCB → solder → probe → fix
-- 🩺 **Biomedical bias**: stethoscopes, closed-loop stimulation, physiological sensing
+## Projects
 
-<p>
-  <img src="https://img.shields.io/badge/Verilog-1f2328?style=for-the-badge&logo=v&logoColor=c8a24a" alt="Verilog"/>
-  <img src="https://img.shields.io/badge/Embedded%20C-1f2328?style=for-the-badge&logo=c&logoColor=c8a24a" alt="Embedded C"/>
-  <img src="https://img.shields.io/badge/Python-1f2328?style=for-the-badge&logo=python&logoColor=c8a24a" alt="Python"/>
-  <img src="https://img.shields.io/badge/STM32-1f2328?style=for-the-badge&logo=stmicroelectronics&logoColor=c8a24a" alt="STM32"/>
-  <img src="https://img.shields.io/badge/ESP32-1f2328?style=for-the-badge&logo=espressif&logoColor=c8a24a" alt="ESP32"/>
-  <img src="https://img.shields.io/badge/Arduino-1f2328?style=for-the-badge&logo=arduino&logoColor=c8a24a" alt="Arduino"/>
-  <img src="https://img.shields.io/badge/EasyEDA-1f2328?style=for-the-badge&logo=easyeda&logoColor=c8a24a" alt="EasyEDA"/>
-  <img src="https://img.shields.io/badge/Firebase-1f2328?style=for-the-badge&logo=firebase&logoColor=c8a24a" alt="Firebase"/>
-</p>
+### Digital Stethoscope
 
-### `3` Field experience
+- **Problem:** Heart and lung sounds are faint and buried in ambient noise.
+- **My part:** Hardware (STM32 Black Pill, MAX4466 mic) and the filtering stage.
+- **Result:** Captured heart and lung sounds and used FFT and filtering to cut ambient noise.
 
-| Role | Organisation | Period | Focus |
-|---|---|---|---|
-| 🤖 **Embedded Firmware Intern** | [Phiscape](https://phiscape.com), a robotics & automation startup in Kollam | May – Jun 2026 | Programming microcontrollers for robotics and automation products |
+<!-- Photo/GIF: <img src="assets/stethoscope.jpg" width="400"/> -->
+Repo: [digital-stethoscope-dsp](https://github.com/gokulsooraj53-star/digital-stethoscope-dsp)
 
-### `4` Application circuits (projects)
+### Solar Panel Monitor
 
-| # | Project | What it shows | Stack |
-|:-:|---|---|---|
-| 01 | 🧠 **[Closed-Loop Bio-Adaptive TENS Unit](https://github.com/gokulsooraj53-star/bio-adaptive-tens)** · *in progress* | ESP32 controller that adapts stimulation intensity from GSR, heart-rate and motion; AFE blanking against HV pulses; current-sense safety cutoff | `ESP32` `Mixed-signal` `Biomedical` |
-| 02 | 🩺 **[Digital Stethoscope with Real-Time DSP](https://github.com/gokulsooraj53-star/digital-stethoscope-dsp)** | STM32 Black Pill + MAX4466 capture; FFT, filtering and adaptive wavelet-regression denoising to separate heart and lung sounds | `STM32` `DSP` `Python` |
-| 03 | ⚙️ **[Water Pump Failure Prediction](https://github.com/gokulsooraj53-star/pump-failure-prediction)** | Predictive maintenance from vibration (MPU6050/I²C), current, voltage and temperature; green/yellow/red alerts; 2-layer PCB | `Arduino` `I²C` `PCB` |
-| 04 | ☀️ **[IoT Solar Panel Health Monitor](https://github.com/gokulsooraj53-star/solar-panel-health-monitor)** | ESP32 + ACS712 V/I/P measurement streamed to Firebase; live web dashboard, health evaluation, analytics | `ESP32` `IoT` `Firebase` |
-| 05 | 🔐 **[Discrete-Logic Digital Code Lock](https://github.com/gokulsooraj53-star/discrete-logic-code-lock)** | 4-bit passcode lock as a hardware state machine: gates, flip-flops, counters, no MCU; breadboard → PCB | `Digital design` `FSM` `PCB` |
+- **Problem:** Tracking a solar panel's output over time.
+- **My part:** ESP32 with an ACS712 current sensor and a voltage divider.
+- **Result:** Voltage, current and power on a web dashboard, with long-term logging.
 
-### `5` Electrical characteristics
+<!-- Photo/GIF: <img src="assets/solar-monitor.jpg" width="400"/> -->
+Repo: [solar-panel-health-monitor](https://github.com/gokulsooraj53-star/solar-panel-health-monitor)
 
-| Parameter | Value |
-|---|---|
-| Degree | B.Tech, Electronics & Communication Engineering, TKM College of Engineering (2024 – 2028) |
-| CGPA | **9.1 / 10** (till date) |
-| Class XII | 92%, Loyola School, Thiruvananthapuram |
-| Certifications | Cadence Workshop (VLSI flow & simulation) · STM32 Workshop · NPTEL Internet of Things (**Elite**) · EV Workshop, NIT Calicut |
-| Leadership | Web Team, IEEE Student Branch · Execom Member, TKMCE |
-| Languages | English · Hindi · Malayalam |
+### Smart Blind Stick
 
-### `6` Ordering information
+- **Problem:** Helping visually impaired users detect obstacles and share where they are.
+- **My part:** Arduino with ultrasonic and vibration sensors, and live location on a web app.
+- **Result:** Tested in real conditions.
 
-Looking for **internships in VLSI, digital design, or embedded hardware**.
-Reach me on [LinkedIn](https://linkedin.com/in/gokul-sooraj) or at **gokulsooraj53@gmail.com**.
+<!-- Photo/GIF: <img src="assets/blind-stick.jpg" width="400"/> -->
+Repo: _add link_
 
-<sub>Datasheet subject to change without notice; the engineer is under active development. 🔧</sub>
+## Certifications and activities
+
+- NPTEL Internet of Things (certified)
+- STM32 workshop
+- Cadence workshop
+- EV workshop, NIT Calicut
+- IEEE Execom and web team member, TKM College of Engineering
+
+## Contact
+
+- Email: [gokulsooraj53@gmail.com](mailto:gokulsooraj53@gmail.com)
+- LinkedIn: [linkedin.com/in/gokul-sooraj](https://www.linkedin.com/in/gokul-sooraj)
