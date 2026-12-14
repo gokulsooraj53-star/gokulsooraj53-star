@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Oscilloscope screen showing the name Gokul Sooraj above an animated signal trace">
   <defs>
     <pattern id="grid" x="24" y="24" width="96" height="42" patternUnits="userSpaceOnUse">
-      <path d="M96 0H0V42" fill="none" stroke="#1f4a36" stroke-width="1"/>
+      <path d="M96 0H0V42" fill="none" stroke="#3b2a1c" stroke-width="1"/>
     </pattern>
     <filter id="glow" x="-5%" y="-30%" width="110%" height="160%">
       <feGaussianBlur stdDeviation="3" result="b"/>
@@ -9,9 +9,9 @@
     </filter>
     <style>
       .mono{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace}
-      .phos{fill:#7dffb2}
-      .dim{fill:#4fae7f}
-      .trace{fill:none;stroke:#7dffb2;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+      .phos{fill:#ffbe5c}
+      .dim{fill:#a9c4a0}
+      .trace{fill:none;stroke:#ffbe5c;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
       .ghost{opacity:.18}
       .sweep{stroke-dasharray:1000;stroke-dashoffset:1000;animation:sweep 4.5s linear infinite}
       @keyframes sweep{0%{stroke-dashoffset:1000;opacity:1}70%{stroke-dashoffset:0;opacity:1}92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
@@ -21,13 +21,13 @@
   </defs>
 
   <!-- instrument bezel: self-contained, so it reads the same on light and dark pages -->
-  <rect x="1" y="1" width="1198" height="298" rx="22" fill="#15191e" stroke="#3a424c" stroke-width="2"/>
-  <rect x="24" y="24" width="1152" height="252" rx="12" fill="#03100a"/>
+  <rect x="1" y="1" width="1198" height="298" rx="22" fill="#1d1712" stroke="#4d3d2e" stroke-width="2"/>
+  <rect x="24" y="24" width="1152" height="252" rx="12" fill="#120c07"/>
   <rect x="24" y="24" width="1152" height="252" rx="12" fill="url(#grid)"/>
   <!-- centre axes with minor ticks -->
-  <path d="M24 150H1176M600 24V276" stroke="#2c6b4d" stroke-width="1.5"/>
-  <path d="M600 24V276" stroke="#2c6b4d" stroke-width="10" stroke-dasharray="1 18.2" opacity=".8"/>
-  <path d="M24 150H1176" stroke="#2c6b4d" stroke-width="10" stroke-dasharray="1 18.2" opacity=".8"/>
+  <path d="M24 150H1176M600 24V276" stroke="#5a4129" stroke-width="1.5"/>
+  <path d="M600 24V276" stroke="#5a4129" stroke-width="10" stroke-dasharray="1 18.2" opacity=".8"/>
+  <path d="M24 150H1176" stroke="#5a4129" stroke-width="10" stroke-dasharray="1 18.2" opacity=".8"/>
 
   <!-- top readouts -->
   <text x="48" y="54" class="mono dim" font-size="15" letter-spacing="2">PART NO.</text>
@@ -44,6 +44,6 @@
 
   <!-- bottom readouts -->
   <text x="48" y="262" class="mono dim" font-size="15">TRIG ↑ CH1   AUTO</text>
-  <circle class="run" cx="1060" cy="257" r="6" fill="#7dffb2"/>
+  <circle class="run" cx="1060" cy="257" r="6" fill="#ffbe5c"/>
   <text x="1152" y="262" class="mono phos" font-size="15" text-anchor="end">RUN</text>
 </svg>
