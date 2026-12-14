@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/oscilloscope.svg" alt="Oscilloscope banner: Gokul Sooraj" width="100%"/>
+  <img src="assets/desk-header.svg" alt="Gokul Sooraj" width="100%"/>
 </p>
 
 <p align="center">3rd-year ECE | TKM College of Engineering, Kollam | Embedded Systems</p>

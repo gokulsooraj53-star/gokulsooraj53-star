@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Gokul Sooraj, header showing a dark desk with a keyboard, coffee cup, glasses, notebook and phone">
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="360" rx="20"/></clipPath>
+    <radialGradient id="vignette" cx="50%" cy="55%" r="75%">
+      <stop offset="0.45" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.6"/>
+    </radialGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2e2e2e"/>
+      <stop offset="1" stop-color="#232323"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6a6a6a"/>
+      <stop offset="1" stop-color="#4a4a4a"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a2a2a"/>
+      <stop offset="0.35" stop-color="#0b0b0b"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <radialGradient id="coffee" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#1a1714"/>
+      <stop offset="1" stop-color="#050505"/>
+    </radialGradient>
+    <pattern id="keys" x="14" y="14" width="58" height="52" patternUnits="userSpaceOnUse">
+      <rect x="4" y="4" width="50" height="44" rx="7" fill="#1c1c1e"/>
+      <rect x="4" y="4" width="50" height="3" rx="1.5" fill="#3a3a3d"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="8" dy="12" stdDeviation="10" flood-color="#000" flood-opacity="0.65"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.07"/></feComponentTransfer>
+    </filter>
+    <style>
+      .sans{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+      .key{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;fill:#d6d6d6;text-anchor:middle}
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- desk surface -->
+    <rect width="1200" height="360" fill="url(#desk)"/>
+    <rect width="1200" height="360" filter="url(#grain)"/>
+
+    <!-- keyboard (cropped at the top-left corner) -->
+    <g transform="translate(-70 -96) rotate(-4)" filter="url(#shadow)">
+      <rect width="500" height="300" rx="16" fill="#3b3b3e"/>
+      <rect x="14" y="14" width="472" height="272" fill="url(#keys)"/>
+      <g class="key">
+        <text x="217" y="149">7</text><text x="275" y="149">8</text><text x="333" y="149">9</text><text x="391" y="149">−</text>
+        <text x="217" y="201">4</text><text x="275" y="201">5</text><text x="333" y="201">6</text><text x="391" y="201">+</text>
+        <text x="217" y="253">1</text><text x="275" y="253">2</text><text x="333" y="253">3</text><text x="391" y="253">=</text>
+      </g>
+    </g>
+
+    <!-- glasses -->
+    <g transform="translate(150 270) rotate(12)" filter="url(#shadow)" fill="none" stroke-linecap="round">
+      <path d="M-150 -30 L-205 -48" stroke="#0e0e0e" stroke-width="6"/>
+      <path d="M-30 -40 L-150 -30" stroke="#0e0e0e" stroke-width="6"/>
+      <ellipse cx="-80" cy="0" rx="62" ry="48" fill="#ffffff" fill-opacity="0.04" stroke="#0e0e0e" stroke-width="8"/>
+      <ellipse cx="70" cy="0" rx="62" ry="48" fill="#ffffff" fill-opacity="0.04" stroke="#0e0e0e" stroke-width="8"/>
+      <path d="M-18 -6 Q-5 -22 8 -6" stroke="#0e0e0e" stroke-width="7"/>
+      <path d="M-126 -26 A62 48 0 0 1 -60 -46" stroke="#9a9a9a" stroke-width="2" opacity=".7"/>
+      <path d="M24 -26 A62 48 0 0 1 90 -46" stroke="#9a9a9a" stroke-width="2" opacity=".7"/>
+    </g>
+
+    <!-- coffee cup, top view -->
+    <g filter="url(#shadow)">
+      <rect x="560" y="140" width="32" height="64" rx="15" fill="#1e1e1e" stroke="#555" stroke-width="4"/>
+      <circle cx="576" cy="66" r="92" fill="#1c1c1c" stroke="#5c5c5c" stroke-width="5"/>
+      <circle cx="576" cy="66" r="76" fill="url(#coffee)"/>
+      <path d="M512 24 A76 76 0 0 1 600 -8" fill="none" stroke="#8c8c8c" stroke-width="3" opacity=".6"/>
+    </g>
+
+    <!-- spiral notebook -->
+    <g transform="translate(690 -15) rotate(-28)" filter="url(#shadow)">
+      <rect width="300" height="236" rx="6" fill="url(#cover)"/>
+      <rect x="10" y="10" width="280" height="216" rx="4" fill="none" stroke="#7a7a7a" stroke-width="1" opacity=".5"/>
+      <g fill="none" stroke="#c9c9c9" stroke-width="3">
+        <path d="M292 18h18"/><path d="M292 32h18"/><path d="M292 46h18"/><path d="M292 60h18"/>
+        <path d="M292 74h18"/><path d="M292 88h18"/><path d="M292 102h18"/><path d="M292 116h18"/>
+        <path d="M292 130h18"/><path d="M292 144h18"/><path d="M292 158h18"/><path d="M292 172h18"/>
+        <path d="M292 186h18"/><path d="M292 200h18"/><path d="M292 214h18"/>
+      </g>
+    </g>
+
+    <!-- phone -->
+    <g transform="translate(995 62) rotate(-28)" filter="url(#shadow)">
+      <rect width="250" height="330" rx="24" fill="#151515" stroke="#3e3e3e" stroke-width="3"/>
+      <rect x="10" y="10" width="230" height="310" rx="16" fill="url(#glass)"/>
+      <path d="M10 60 L150 10 L240 10 L10 170 Z" fill="#ffffff" opacity=".04"/>
+    </g>
+
+    <!-- name in the open desk space -->
+    <text x="640" y="272" text-anchor="middle" class="sans" font-size="64" font-weight="300" letter-spacing="3" fill="#efefef">Gokul Sooraj</text>
+    <text x="640" y="310" text-anchor="middle" class="sans" font-size="15" letter-spacing="6" fill="#9b9b9b">ECE  ·  EMBEDDED SYSTEMS  ·  HARDWARE DESIGN</text>
+
+    <rect width="1200" height="360" fill="url(#vignette)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="358" rx="20" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+</svg>
