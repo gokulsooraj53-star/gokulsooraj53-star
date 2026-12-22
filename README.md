@@ -59,6 +59,16 @@ Repo: [digital-stethoscope-dsp](https://github.com/gokulsooraj53-star/digital-st
 
 Repo: [solar-panel-health-monitor](https://github.com/gokulsooraj53-star/solar-panel-health-monitor)
 
+### Smart Blind Stick
+
+- **Problem:** Helping visually impaired users detect obstacles and share where they are.
+- **My part:** Arduino with an ultrasonic sensor and vibration motor, and live location on a web app (team of four).
+- **Result:** A working stick that vibrates harder as an obstacle gets closer, with a 3D-printed case.
+
+<img src="https://raw.githubusercontent.com/gokulsooraj53-star/smart-blind-stick/main/docs/blind-stick.jpg" alt="The finished smart blind stick" width="200"/>
+
+Repo: [smart-blind-stick](https://github.com/gokulsooraj53-star/smart-blind-stick)
+
 ## Certifications and activities
 
 - NPTEL Internet of Things (certified)
