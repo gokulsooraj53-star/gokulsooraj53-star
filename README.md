@@ -45,7 +45,8 @@ Repo: [pump-failure-prediction](https://github.com/gokulsooraj53-star/pump-failu
 - **My part:** Hardware (STM32 Black Pill, MAX4466 mic) and the filtering stage.
 - **Result:** Captured heart and lung sounds and used FFT and filtering to cut ambient noise.
 
-<!-- Photo/GIF: <img src="assets/stethoscope.jpg" width="400"/> -->
+<img src="https://raw.githubusercontent.com/gokulsooraj53-star/digital-stethoscope-dsp/main/docs/stethoscope.jpg" alt="The finished digital stethoscope" width="260"/>
+
 Repo: [digital-stethoscope-dsp](https://github.com/gokulsooraj53-star/digital-stethoscope-dsp)
 
 ### Solar Panel Monitor
@@ -54,7 +55,8 @@ Repo: [digital-stethoscope-dsp](https://github.com/gokulsooraj53-star/digital-st
 - **My part:** ESP32 with an ACS712 current sensor and a voltage divider.
 - **Result:** Voltage, current and power on a web dashboard, with long-term logging.
 
-<!-- Photo/GIF: <img src="assets/solar-monitor.jpg" width="400"/> -->
+<img src="https://raw.githubusercontent.com/gokulsooraj53-star/solar-panel-health-monitor/main/docs/solar-monitor.jpg" alt="Solar panel monitor prototype" width="260"/>
+
 Repo: [solar-panel-health-monitor](https://github.com/gokulsooraj53-star/solar-panel-health-monitor)
 
 ## Certifications and activities
